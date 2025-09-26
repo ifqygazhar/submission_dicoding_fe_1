@@ -3,6 +3,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const articlesContent = document.getElementById("articles-content");
   const homeLink = document.getElementById("home-link");
   const articlesLink = document.getElementById("articles-link");
+  const aboutContent = document.getElementById("about");
+  const contactContent = document.getElementById("contact");
 
   const homeLogo = document.getElementById("home-logo");
   if (homeLogo && homeLink) {
@@ -34,6 +36,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const showHomePage = () => {
     homeContent.classList.remove("hidden");
+    aboutContent.classList.remove("hidden");
+    contactContent.classList.remove("hidden");
     articlesContent.classList.add("hidden");
 
     homeLink.parentElement.classList.add("active");
@@ -42,6 +46,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const showArticlesPage = () => {
     homeContent.classList.add("hidden");
+    aboutContent.classList.add("hidden");
+    contactContent.classList.add("hidden");
     articlesContent.classList.remove("hidden");
 
     homeLink.parentElement.classList.remove("active");
