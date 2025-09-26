@@ -1,0 +1,25 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    font-family: "Poppins", sans-serif;
+    color: #333333;
+    background-color: #f8f7f2;
+    margin: 0;
+}
+
+main {
+    flex: 1 0 auto;
+}

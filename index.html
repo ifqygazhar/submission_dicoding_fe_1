@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+            xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <link rel="stylesheet" href="assets/css/config.css" />
+        <link rel="stylesheet" href="assets/css/app.css" />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link
+            rel="icon"
+            type="image/png"
+            href="assets/favicon/favicon-96x96.png"
+            sizes="96x96"
+        />
+        <link
+            rel="icon"
+            type="image/svg+xml"
+            href="assets/favicon/favicon.svg"
+        />
+        <link rel="shortcut icon" href="assets/favicon/favicon.ico" />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="assets/favicon/apple-touch-icon.png"
+        />
+        <link rel="manifest" href="assets/favicon/site.webmanifest" />
+        <meta name="apple-mobile-web-app-title" content="Kopilialisme" />
+        <link rel="manifest" href="assets/site.webmanifest" />
+        <title>My Kopi</title>
+    </head>
+    <body>
+        <header class="header-container">
+            <div class="container px-4 py-4 mx-auto">
+                <h1 class="text-xl">Kopialisme</h1>
+            </div>
+        </header>
+        <main class="px-4 container mx-auto">
+            <!-- Konten Halaman Utama -->
+            <div id="home-content" class="content-description py-4 px-4">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex flex-col justify-center gap-2">
+                        <h1 class="title">Mari ngopi</h1>
+                        <p class="text-justify">
+                            Secangkir kopi bukan cuma minuman, melainkan sebuah
+                            pengalaman. Dari biji yang dipanen dengan teliti
+                            hingga aroma yang menguar saat diseduh, setiap
+                            tegukan menceritakan kisahnya sendiri. Kopi adalah
+                            jembatan yang menghubungkan budaya dan tradisi dari
+                            seluruh dunia. Ia menemani kita di pagi hari untuk
+                            memulai aktivitas, menjadi alasan untuk berkumpul
+                            bersama teman, atau sekadar menjadi teman setia saat
+                            tenggelam dalam kesibukan. Di setiap cangkir, Anda
+                            bisa menemukan keragaman cita rasa — mulai dari rasa
+                            manis dan lembut, hingga sensasi pahit yang kuat.
+                            Mari kita jelajahi dunia kopi dan temukan secangkir
+                            kopi yang sempurna untuk Anda.
+                        </p>
+                        <div class="btn">
+                            <button
+                                class="w-1/4 rounded-md py-4 px-4 cursor-pointer"
+                            >
+                                <span class="btn-text">Ayo coba!</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="slider-container relative rounded-md">
+                        <div class="slider-wrapper flex"></div>
+                        <button
+                            id="prevBtn"
+                            class="absolute top-1/2 left-2 transform -translate-y-1/2 p-2 rounded-full cursor-pointer z-10"
+                        >
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="h-6 w-6 text-gray-800"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M15 19l-7-7 7-7"
+                                />
+                            </svg>
+                        </button>
+                        <button
+                            id="nextBtn"
+                            class="absolute top-1/2 right-2 transform -translate-y-1/2 p-2 rounded-full cursor-pointer z-10"
+                        >
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="h-6 w-6 text-gray-800"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                            >
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="2"
+                                    d="M9 5l7 7-7 7"
+                                />
+                            </svg>
+                        </button>
+                        <div
+                            class="slider-dots absolute bottom-4 left-1/2 -translate-x-1/2 flex"
+                        ></div>
+                    </div>
+                </div>
+            </div>
+
+            <article
+                id="articles-content"
+                class="article-grid hidden"
+            ></article>
+
+            <aside>
+                <div class="tab-navigation flex">
+                    <div class="aside-logo-wrap"></div>
+                    <ul
+                        class="flex m-auto items-center justify-center rounded-md gap-2"
+                    >
+                        <a href="#" id="home-logo" aria-label="Home">
+                            <img
+                                width="30px"
+                                src="assets/favicon/favicon.svg"
+                                alt="Kopialisme"
+                                class="aside-logo"
+                            />
+                        </a>
+
+                        <li class="active">
+                            <a href="#" id="home-link">
+                                <i class="fa-solid fa-house"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" id="articles-link">
+                                <i class="fa-solid fa-newspaper"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+        </main>
+        <footer class="site-footer w-full">
+            <div
+                class="container px-4 py-2 mx-auto flex justify-center items-center"
+            >
+                <span>© <span id="year"></span> Kopialisme</span>
+            </div>
+        </footer>
+
+        <script src="assets/js/footer.js"></script>
+        <script src="assets/js/carousel.js"></script>
+        <script src="assets/js/data.js"></script>
+        <script src="assets/js/artikel.js"></script>
+    </body>
+</html>
